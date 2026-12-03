@@ -26,7 +26,7 @@ for (const item of senaraiMenu) {
 
   const harga = document.createElement('span');
   harga.className = 'harga';
-  harga.textContent = MATA_WANG + item.harga.toFixed(2)
+  harga.textContent = MATA_WANG + item.harga.toFixed(2);
 
   li.append(nama, harga);
   senarai.append(li);
