@@ -1,6 +1,7 @@
 // 1. Senarai menu: setiap item ada nama dan harga
 //    (Dua item telah diubah suai: Mi Goreng -> Nasi Ayam, Milo Ais -> Kuih Karipap)
-const menu = [
+const MATA_WANG = 'RM';
+const senaraiMenu = [
   { nama: 'Nasi Lemak Biasa', harga: 3.00 },
   { nama: 'Nasi Ayam', harga: 5.00 },
   { nama: 'Roti Canai', harga: 1.50 },
@@ -16,7 +17,7 @@ document.querySelector('#tarikh').textContent = hariIni;
 
 // 3. Untuk setiap item menu, cipta satu kad dan masukkan ke dalam senarai
 const senarai = document.querySelector('#senarai-menu');
-for (const item of menu) {
+for (const item of senaraiMenu) {
   const li = document.createElement('li');
   li.className = 'kad-menu';
 
@@ -25,10 +26,10 @@ for (const item of menu) {
 
   const harga = document.createElement('span');
   harga.className = 'harga';
-  harga.textContent = 'RM' + item.harga.toFixed(2);
+  harga.textContent = MATA_WANG + item.harga.toFixed(2)
 
   li.append(nama, harga);
   senarai.append(li);
 }
 
-console.log('App Kantin KVKS sedia. Bilangan menu:', menu.length);
+console.log('App Kantin KVKS sedia. Bilangan menu:', senaraiMenu.length);
